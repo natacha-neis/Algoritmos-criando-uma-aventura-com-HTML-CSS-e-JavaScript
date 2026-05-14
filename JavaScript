@@ -1,0 +1,25 @@
+function escolher(decisao) {
+  const texto = document.getElementById('historia');
+  const botoes = document.getElementById('botoes');
+
+  if (decisao === 'entrar') {
+    texto.innerText = "Você encontrou um baú de tesouro! O que faz?";
+    botoes.innerHTML = `
+      <button onclick="final('ouro')">Pegar o ouro</button>
+      <button onclick="final('armadilha')">Ignorar e sair</button>
+    `;
+  } else {
+    texto.innerText = "Você se perdeu na floresta e a aventura acabou.";
+    botoes.innerHTML = "<button onclick='location.reload()'>Reiniciar</button>";
+  }
+}
+
+function final(resultado) {
+  const texto = document.getElementById('historia');
+  if (resultado === 'ouro') {
+    texto.innerText = "Parabéns! Você ficou rico e venceu o jogo!";
+  } else {
+    texto.innerText = "Era uma armadilha! Você foi capturado.";
+  }
+  document.getElementById('botoes').innerHTML = "<button onclick='location.reload()'>Jogar Novamente</button>";
+}
