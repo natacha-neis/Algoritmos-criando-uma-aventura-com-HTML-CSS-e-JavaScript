@@ -1,0 +1,15 @@
+#game-container {
+  font-family: 'Courier New', monospace;
+  background: #1a1a1a;
+  color: #00ff41;
+  padding: 20px;
+  border: 2px solid #00ff41;
+}
+
+button {
+  background: #333;
+  color: #00ff41;
+  border: 1px solid #00ff41;
+  margin: 5px;
+  cursor: pointer;
+}
